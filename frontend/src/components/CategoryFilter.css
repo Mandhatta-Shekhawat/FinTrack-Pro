@@ -1,0 +1,23 @@
+.category-filter {
+    display: flex;
+    align-items: center;
+}
+
+.category-select {
+    padding: 10px 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #2d3748;
+    background: #fff;
+    cursor: pointer;
+    outline: none;
+    min-width: 160px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    margin: 0;
+}
+
+.category-select:focus {
+    border-color: #764ba2;
+    box-shadow: 0 0 0 3px rgba(118, 75, 162, 0.15);
+}
