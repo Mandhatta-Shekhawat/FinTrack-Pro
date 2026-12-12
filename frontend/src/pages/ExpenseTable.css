@@ -1,0 +1,155 @@
+.expense-table-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+.expense-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.expense-table thead th {
+    text-align: left;
+    padding: 16px 20px;
+    background-color: #f7fafc;
+    color: #4a5568;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    font-weight: 700;
+    border-bottom: 1px solid #edf2f7;
+    white-space: nowrap;
+}
+
+.expense-row td {
+    padding: 14px 20px;
+    border-bottom: 1px solid #edf2f7;
+    color: #2d3748;
+    white-space: nowrap;
+}
+
+.expense-row {
+    transition: background-color 0.15s ease;
+}
+
+.expense-row:hover {
+    background-color: #f9fafc;
+}
+
+.expense-row:last-child td {
+    border-bottom: none;
+}
+
+.expense-description {
+    font-weight: 600;
+    white-space: normal;
+    min-width: 160px;
+}
+
+.category-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background-color: #edf2f7;
+    color: #4a5568;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.type-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.badge-income {
+    background-color: rgba(56, 239, 125, 0.15);
+    color: #11998e;
+}
+
+.badge-expense {
+    background-color: rgba(244, 92, 67, 0.12);
+    color: #eb3349;
+}
+
+.expense-amount {
+    font-weight: 700;
+}
+
+.text-income {
+    color: #11998e;
+}
+
+.text-expense {
+    color: #eb3349;
+}
+
+.expense-date {
+    color: #718096;
+}
+
+.delete-icon-button {
+    background-color: rgba(235, 51, 73, 0.1);
+    color: #eb3349;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 10px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    box-shadow: none;
+}
+
+.delete-icon-button:hover {
+    background-color: #eb3349;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    color: #a0aec0;
+}
+
+.empty-icon {
+    font-size: 40px;
+    margin-bottom: 14px;
+    color: #cbd5e0;
+}
+
+.empty-state p {
+    font-size: 16px;
+    font-weight: 600;
+    color: #4a5568;
+    margin-bottom: 6px;
+}
+
+.empty-state span {
+    font-size: 13px;
+    max-width: 320px;
+}
+
+@media (max-width: 640px) {
+    .expense-table thead th,
+    .expense-row td {
+        padding: 12px 14px;
+    }
+}
